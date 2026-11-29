@@ -6,10 +6,13 @@ midi_clock: Yes
 instructions:
 
 midi_channel:
-  instructions: |+
+  instructions: |-
+    Tap the Grid's Contextual Menu in the top-right corner and select Settings > Device > MIDI.
+    Set MIDI CHANNEL to the channel Quad Cortex should respond to, or select OMNI to receive on all channels.
 
 pc:
-  description:
+  description: |-
+    Program Change 0-127 recalls a preset within the preset group selected by CC 0 (Bank MSB: 0 = presets 0-127, 1 = presets 128-256) and the setlist selected by CC 32 (Bank LSB).
 
 
 cc:
@@ -37,10 +40,22 @@ cc:
     name: Expression Pedal 2
     value: 2
     type: variable
-  - description: null
-    max: 127
+  - description: Selects the Factory Presets setlist
+    max: 0
     min: 0
-    name: Bank (LSB) - Setlist change (PC)
+    name: Bank (LSB) - Setlist - Factory Presets
+    value: 32
+    type: variable
+  - description: Selects the My Presets setlist
+    max: 1
+    min: 1
+    name: Bank (LSB) - Setlist - My Presets
+    value: 32
+    type: variable
+  - description: Selects User folder 2-12
+    max: 12
+    min: 2
+    name: Bank (LSB) - Setlist - User folders
     value: 32
     type: variable
   - description: Preset/Stomp/Scene Mode, and Gig View
@@ -97,10 +112,10 @@ cc:
     name: Scene Select
     value: 43
     type: variable
-  - description: null
+  - description: Emulates a Tap Tempo press. Any value 0-127 counts as one tap; the value does not set a BPM.
     max: 127
     min: 0
-    name: Tempo BPM
+    name: Tap Tempo
     value: 44
     type: variable
   - description: null
@@ -163,15 +178,15 @@ cc:
     min: 64
     max: 127
     type: variable
-  - name: Close Looper UI (>= CorOS 2.1.0)
+  - name: Open Looper X Editor (>= CorOS 2.1.0)
     value: 48
-    description: ''
+    description: Opens the Looper X parameter editor in Perform mode. A Looper X block must be on the grid.
     min: 0
     max: 63
     type: variable
-  - name: Open Looper UI (>= CorOS 2.1.0)
+  - name: Close Looper X Editor (>= CorOS 2.1.0)
     value: 48
-    description: ''
+    description: Closes the Looper X parameter editor.
     min: 64
     max: 127
     type: variable
@@ -273,4 +288,16 @@ cc:
     description: Value 0-13 = Grid > I/Os > Multi Out
     min: 0
     max: 13
+    type: variable
+  - name: Ignore Duplicate PC - Off
+    value: 62
+    description: Presets reload each time the same PC arrives.
+    min: 0
+    max: 63
+    type: variable
+  - name: Ignore Duplicate PC - On
+    value: 62
+    description: Repeated identical PC messages do not reload the preset, and the related CC 0 and CC 32 messages are ignored too. The device keeps this setting until another value is received.
+    min: 64
+    max: 127
     type: variable
