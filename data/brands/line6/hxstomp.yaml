@@ -6,13 +6,15 @@ midi_clock: Yes
 instructions:
 
 midi_channel:
-  instructions: |+
-    Press both '< PAGE' and 'PAGE >' buttons together.
-    Press 'PAGE >' and press Knob 1 to enter Global Settings.
+  instructions: |-
+    Press both '< PAGE' and 'PAGE >' buttons together to open the Menu.
+    Press 'PAGE >', then press Knob 2 (Global Settings).
     Turn the Upper Knob to select 'MIDI/Tempo'.
-    Press 'PAGE >' until you see MIDI Channel and turn the knob to select your desired MIDI channel.
+    On page 1, turn Knob 1 (MIDI Base Channel) to select the channel. The default is channel 1.
 pc:
-  description:
+  description: |-
+    Program Change 0-125 recalls one of the 126 presets (42 banks of three: A, B, C). The preset list screen shows the PC number to send for each preset, and the CC 69 value for the current snapshot.
+    CC 0 (Bank MSB) and CC 32 (Bank LSB) are reserved but unused.
 
 cc:
   - name: Emulate Exp 1 Pedal
@@ -201,9 +203,57 @@ cc:
     type: variable
     min: 4
     max: 4
-  - name: 'Footswitch: Previous foorswitch mode'
+  - name: 'Footswitch Mode: Previous footswitch mode'
     value: 71
     description: ''
     type: variable
     min: 5
     max: 5
+  - name: Previous Preset
+    value: 72
+    description: Loads the previous preset.
+    type: variable
+    min: 0
+    max: 63
+  - name: Next Preset
+    value: 72
+    description: Loads the next preset.
+    type: variable
+    min: 64
+    max: 127
+  - name: Toggle Play / Edit View
+    value: 73
+    description: Toggles between the Play and Edit views.
+    type: variable
+    min: 0
+    max: 127
+  - name: Parameter Knob 1
+    value: 75
+    description: Global control of Parameter Knob 1.
+    type: variable
+    min: 0
+    max: 127
+  - name: Parameter Knob 2
+    value: 76
+    description: Global control of Parameter Knob 2.
+    type: variable
+    min: 0
+    max: 127
+  - name: Parameter Knob 3
+    value: 77
+    description: Global control of Parameter Knob 3.
+    type: variable
+    min: 0
+    max: 127
+  - name: Page Left
+    value: 81
+    description: Moves to the page on the left.
+    type: variable
+    min: 0
+    max: 63
+  - name: Page Right
+    value: 81
+    description: Moves to the page on the right.
+    type: variable
+    min: 64
+    max: 127
