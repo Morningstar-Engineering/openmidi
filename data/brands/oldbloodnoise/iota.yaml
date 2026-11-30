@@ -1,10 +1,10 @@
 brand: oldbloodnoise
 model: iota
-brandName: Old Blood Noise
+brandName: Old Blood Noise Endeavors
 modelName: Iota
 device_type: synth
 email: blakesmietanski@gmail.com
-url: Please change brand to Old Blood Noise Endeavors to match previous entries.
+url:
 midi_channel:
   instructions: 'Default = 1, use CC message to change'
 midi_inputs: []
