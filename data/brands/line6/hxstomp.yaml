@@ -161,13 +161,13 @@ cc:
     type: variable
     min: 9
     max: 9
-  - name: Bypass
+  - name: 'All Bypass: Bypass'
     value: 70
     description: ''
     type: variable
     min: 0
     max: 63
-  - name: Engage
+  - name: 'All Bypass: On'
     value: 70
     description: ''
     type: variable
