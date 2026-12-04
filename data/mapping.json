@@ -363,6 +363,10 @@
         {
           "name": "Slicer SL-2",
           "value": "slicer-sl2"
+        },
+        {
+          "name": "SY-200",
+          "value": "sy-200"
         }
       ]
     },
@@ -383,6 +387,10 @@
         {
           "name": "Ayahuasca",
           "value": "ayahuasca"
+        },
+        {
+          "name": "Bad Mood",
+          "value": "badmood"
         },
         {
           "name": "Big Time",
@@ -1269,6 +1277,10 @@
         {
           "name": "Revelation Reverb 2.0",
           "value": "revelationreverb20"
+        },
+        {
+          "name": "Revelation Reverb V3",
+          "value": "revelationreverbv3"
         }
       ]
     },
@@ -2123,6 +2135,16 @@
       ]
     },
     {
+      "name": "Old Blood Noise",
+      "value": "oldbloodnoise",
+      "models": [
+        {
+          "name": "Iota",
+          "value": "iota"
+        }
+      ]
+    },
+    {
       "name": "Old Blood Noise Endeavors",
       "value": "oldbloodnoiseendeavors",
       "models": [
@@ -2137,6 +2159,10 @@
         {
           "name": "Dark Star Stereo Soundscape Reverb",
           "value": "darkstarstereosoundscapereverb"
+        },
+        {
+          "name": "Float v2",
+          "value": "floatv2"
         },
         {
           "name": "MTET",
@@ -2321,6 +2347,16 @@
         {
           "name": "Bias Rack",
           "value": "biasrack"
+        }
+      ]
+    },
+    {
+      "name": "Quilter Labs",
+      "value": "quilterlabs",
+      "models": [
+        {
+          "name": "Elevate",
+          "value": "elevate"
         }
       ]
     },
@@ -2948,6 +2984,10 @@
       "name": "Tone King",
       "value": "toneking",
       "models": [
+        {
+          "name": "Imperial Preamp",
+          "value": "imperialpreamp"
+        },
         {
           "name": "Imperial Tri-Tube Preamp",
           "value": "imperialtritubepreamp"

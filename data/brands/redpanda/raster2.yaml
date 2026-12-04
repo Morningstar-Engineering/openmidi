@@ -98,8 +98,7 @@ cc:
     type: variable
   - name: SHIFT/TAP footswitch
     value: '80'
-    description: "Use gated mode to send 127 on \npress and 0 on release. Matches \nfootswitch
-    behavior.\n0-63      Off (release)\n64-127  On (press)"
+    description: "Use gated mode to send 127 on \npress and 0 on release. Matches \nfootswitch behavior.\n0-63      Off (release)\n64-127  On (press)"
     min: 0
     max: 0
     type: variable
@@ -117,8 +116,7 @@ cc:
     type: variable
   - name: ON footswitch
     value: '81'
-    description: "Use gated mode to send 127 on \npress and 0 on release. Matches \nfootswitch
-    behavior.    0-63 Off (release)   64-127  On (press)"
+    description: "Use gated mode to send 127 on \npress and 0 on release. Matches \nfootswitch behavior.    0-63 Off (release)   64-127  On (press)"
     min: 0
     max: 0
     type: variable
@@ -192,29 +190,13 @@ cc:
     type: variable
   - name: Delay note division
     value: '108'
-    description: "0: Off (tap tempo disabled); \n1: 8 measure; \n2: 7 measures; \n3:
-    6 measures; \n4: 5 measures; \n5: 4 measures; \n6: 3 measures; \n7: 2 measures;
-    \n8: 2 measure triplet; \n9: Dotted whole note; \n10: Whole note; \n11: Whole
-    note triplet; \n12: Dotted half note; \n13: Half note; \n14: Half note triplet;
-    \n15: Dotted quarter note; \n16: Quarter note; \n17: Quarter note triplet; \n18:
-    Dotted eighth note; \n19: Eighth note; \n20: Eighth note triplet; \n21: Dotted
-    16th note; \n22: 16th note;\n23: 16th note triplet; \n24: Dotted 32nd note; \n25:
-    32nd note; \n26: 32nd note triplet; \n27: Dotted 64th note; \n28: 64th note; \n29:
-    64th note triplet; \n30: Dotted 128th note; \n31: 128th note;"
+    description: "0: Off (tap tempo disabled); \n1: 8 measure; \n2: 7 measures; \n3: 6 measures; \n4: 5 measures; \n5: 4 measures; \n6: 3 measures; \n7: 2 measures; \n8: 2 measure triplet; \n9: Dotted whole note; \n10: Whole note; \n11: Whole note triplet; \n12: Dotted half note; \n13: Half note; \n14: Half note triplet; \n15: Dotted quarter note; \n16: Quarter note; \n17: Quarter note triplet; \n18: Dotted eighth note; \n19: Eighth note; \n20: Eighth note triplet; \n21: Dotted 16th note; \n22: 16th note;\n23: 16th note triplet; \n24: Dotted 32nd note; \n25: 32nd note; \n26: 32nd note triplet; \n27: Dotted 64th note; \n28: 64th note; \n29: 64th note triplet; \n30: Dotted 128th note; \n31: 128th note;"
     min: 0
     max: '31'
     type: variable
   - name: Modulation note division
     value: '109'
-    description: "0: Off (tap tempo disabled); \n1: 8 measure; \n2: 7 measures; \n3:
-    6 measures; \n4: 5 measures; \n5: 4 measures; \n6: 3 measures; \n7: 2 measures;
-    \n8: 2 measure triplet; \n9: Dotted whole note; \n10: Whole note; \n11: Whole
-    note triplet; \n12: Dotted half note; \n13: Half note; \n14: Half note triplet;
-    \n15: Dotted quarter note; \n16: Quarter note; \n17: Quarter note triplet; \n18:
-    Dotted eighth note; \n19: Eighth note; \n20: Eighth note triplet; \n21: Dotted
-    16th note; \n22: 16th note;\n23: 16th note triplet; \n24: Dotted 32nd note; \n25:
-    32nd note; \n26: 32nd note triplet; \n27: Dotted 64th note; \n28: 64th note; \n29:
-    64th note triplet; \n30: Dotted 128th note; \n31: 128th note;"
+    description: "0: Off (tap tempo disabled); \n1: 8 measure; \n2: 7 measures; \n3: 6 measures; \n4: 5 measures; \n5: 4 measures; \n6: 3 measures; \n7: 2 measures; \n8: 2 measure triplet; \n9: Dotted whole note; \n10: Whole note; \n11: Whole note triplet; \n12: Dotted half note; \n13: Half note; \n14: Half note triplet; \n15: Dotted quarter note; \n16: Quarter note; \n17: Quarter note triplet; \n18: Dotted eighth note; \n19: Eighth note; \n20: Eighth note triplet; \n21: Dotted 16th note; \n22: 16th note;\n23: 16th note triplet; \n24: Dotted 32nd note; \n25: 32nd note; \n26: 32nd note triplet; \n27: Dotted 64th note; \n28: 64th note; \n29: 64th note triplet; \n30: Dotted 128th note; \n31: 128th note;"
     min: 0
     max: '31'
     type: variable
