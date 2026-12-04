@@ -389,6 +389,10 @@
           "value": "ayahuasca"
         },
         {
+          "name": "Bad Mood",
+          "value": "badmood"
+        },
+        {
           "name": "Big Time",
           "value": "bigtime"
         },
@@ -2141,6 +2145,10 @@
         {
           "name": "Dark Star Stereo Soundscape Reverb",
           "value": "darkstarstereosoundscapereverb"
+        },
+        {
+          "name": "Float v2",
+          "value": "floatv2"
         },
         {
           "name": "MTET",
