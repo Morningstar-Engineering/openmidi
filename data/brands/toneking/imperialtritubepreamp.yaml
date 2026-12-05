@@ -9,7 +9,7 @@ midi_channel:
   instructions: ''
 midi_inputs: []
 midi_outputs: []
-midi_thru: 'No'
+midi_thru: 'Yes'
 pc:
   description: ''
 cc:
@@ -106,13 +106,13 @@ cc:
   - name: HF Comp Off
     value: '29'
     description: High Frequency Compensation Off
-    type: group
+    type: fixed
     min: 0
     max: '0'
   - name: HF Comp On
     value: '29'
     description: High Frequency Compensation On
-    type: group
+    type: fixed
     min: '1'
     max: '1'
   - name: Lowpass 15 kHz
