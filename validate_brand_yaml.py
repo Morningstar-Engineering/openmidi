@@ -283,7 +283,108 @@ def validate_yaml_file(
     validate_document(path_str, data, issues)
 
 
-def load_mapping(issues: IssueCollector) -> dict | None:
+def validate_mapping_structure(mapping: dict, issues: IssueCollector) -> None:
+    """Validate the structure of mapping.json beyond basic JSON syntax."""
+    path = str(MAPPING_PATH)
+
+    brands = mapping.get("brands")
+    if "brands" not in mapping:
+        issues.error(path, "missing required key 'brands'")
+        return
+    if not isinstance(brands, list):
+        issues.error(path, "'brands' must be a list")
+        return
+
+    seen_brand_values: dict[str, int] = {}
+
+    for brand_index, brand in enumerate(brands):
+        brand_path = f"{path}:brands[{brand_index}]"
+
+        if not isinstance(brand, dict):
+            issues.error(brand_path, "must be a mapping")
+            continue
+
+        brand_name = brand.get("name")
+        brand_value = brand.get("value")
+        models = brand.get("models")
+
+        if "name" not in brand:
+            issues.error(brand_path, "missing required field 'name'")
+        elif not isinstance(brand_name, str):
+            issues.error(brand_path, "'name' must be a string")
+        elif not brand_name.strip():
+            issues.error(brand_path, "'name' must be a non-empty string")
+
+        if "value" not in brand:
+            issues.error(brand_path, "missing required field 'value'")
+        elif not isinstance(brand_value, str):
+            issues.error(brand_path, "'value' must be a string")
+        elif not brand_value.strip():
+            issues.error(brand_path, "'value' must be a non-empty string")
+        else:
+            if "/" in brand_value or "\\" in brand_value:
+                issues.error(
+                    brand_path,
+                    f"'value' contains invalid path character: {brand_value!r}",
+                )
+            if brand_value in seen_brand_values:
+                issues.error(
+                    brand_path,
+                    f"duplicate brand value {brand_value!r} "
+                    f"(first at brands[{seen_brand_values[brand_value]}])",
+                )
+            else:
+                seen_brand_values[brand_value] = brand_index
+
+        if "models" not in brand:
+            issues.error(brand_path, "missing required field 'models'")
+            continue
+        if not isinstance(models, list):
+            issues.error(brand_path, "'models' must be a list")
+            continue
+
+        seen_model_values: dict[str, int] = {}
+
+        for model_index, model in enumerate(models):
+            model_path = f"{brand_path}:models[{model_index}]"
+
+            if not isinstance(model, dict):
+                issues.error(model_path, "must be a mapping")
+                continue
+
+            model_name = model.get("name")
+            model_value = model.get("value")
+
+            if "name" not in model:
+                issues.error(model_path, "missing required field 'name'")
+            elif not isinstance(model_name, str):
+                issues.error(model_path, "'name' must be a string")
+            elif not model_name.strip():
+                issues.error(model_path, "'name' must be a non-empty string")
+
+            if "value" not in model:
+                issues.error(model_path, "missing required field 'value'")
+            elif not isinstance(model_value, str):
+                issues.error(model_path, "'value' must be a string")
+            elif not model_value.strip():
+                issues.error(model_path, "'value' must be a non-empty string")
+            else:
+                if "/" in model_value or "\\" in model_value:
+                    issues.error(
+                        model_path,
+                        f"'value' contains invalid path character: {model_value!r}",
+                    )
+                if model_value in seen_model_values:
+                    issues.error(
+                        model_path,
+                        f"duplicate model value {model_value!r} "
+                        f"(first at models[{seen_model_values[model_value]}])",
+                    )
+                else:
+                    seen_model_values[model_value] = model_index
+
+
+def load_mapping(issues: IssueCollector, validate_structure: bool = True) -> dict | None:
     if not MAPPING_PATH.is_file():
         issues.error(str(MAPPING_PATH), "file not found")
         return None
@@ -297,6 +398,9 @@ def load_mapping(issues: IssueCollector) -> dict | None:
     if not isinstance(mapping, dict):
         issues.error(str(MAPPING_PATH), "root must be a mapping")
         return None
+
+    if validate_structure:
+        validate_mapping_structure(mapping, issues)
 
     return mapping
 
