@@ -1,0 +1,190 @@
+brand: Tone King
+model: Royce
+device_type: effect
+email: pdimarco58@gmail.com
+url: ''
+midi_channel:
+  instructions: Via Synergy Editor
+midi_clock: Unknown
+midi_inputs: []
+midi_outputs: []
+midi_thru: 'No'
+pc:
+  description: 'Amp Presets '
+phantom_power: 'No'
+midi_mapping: Not Applicable
+cc:
+  - name: Bypass Off
+    value: 24
+    description: Preamp bypassed
+    type: group
+    min: 0
+    max: 0
+  - name: Bypass On
+    value: 24
+    description: Preamp On
+    type: group
+    min: 1
+    max: 1
+  - name: Bypass Toggle
+    value: 24
+    description: Preamp Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: Rhythm Channel
+    value: 25
+    description: Rhythm Channel On
+    type: group
+    min: 0
+    max: 0
+  - name: Lead Channel
+    value: 25
+    description: Lead Channel On
+    type: group
+    min: 1
+    max: 1
+  - name: Channel Toggle
+    value: 25
+    description: Channel Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: Loop Bypass Off
+    value: 26
+    description: FX Loop Engaged
+    type: group
+    min: 0
+    max: 0
+  - name: Loop Bypass On
+    value: 26
+    description: FX Loop Bypassed
+    type: group
+    min: 1
+    max: 1
+  - name: Loop Bypass Toggle
+    value: 26
+    description: FX Loop Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: IR Bypass Off
+    value: 27
+    description: Speaker Impulse Response Engaged
+    type: group
+    min: 0
+    max: 0
+  - name: IR Bypass On
+    value: 27
+    description: Speaker Impulse Response Bypassed
+    type: group
+    min: 1
+    max: 1
+  - name: IR Toggle
+    value: 27
+    description: Speaker Impulse Response Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: Cab 1
+    value: 28
+    description: Speaker Cab 1
+    type: group
+    min: 0
+    max: 0
+  - name: Cab 2
+    value: 28
+    description: Speaker Cab 2
+    type: group
+    min: 1
+    max: 1
+  - name: Cab 3
+    value: 28
+    description: Speaker Cab 3
+    type: group
+    min: 2
+    max: 2
+  - name: HF Comp Off
+    value: 29
+    description: High Frequency Compensation Off
+    type: fixed
+    min: 0
+    max: 0
+  - name: HF Comp On
+    value: 29
+    description: High Frequency Compensation On
+    type: fixed
+    min: 1
+    max: 1
+  - name: Lowpass 15 kHz
+    value: 30
+    description: Lowpass Filter 1
+    type: group
+    min: 0
+    max: 0
+  - name: Lowpass 10 kHz
+    value: 30
+    description: Lowpass Filter 2
+    type: group
+    min: 1
+    max: 1
+  - name: Lowpass 5 kHz
+    value: 30
+    description: Lowpass Filter 3
+    type: group
+    min: 2
+    max: 2
+  - name: Reverb Off
+    value: 31
+    description: Reverb Off
+    type: group
+    min: 0
+    max: 0
+  - name: Reverb On
+    value: 31
+    description: Reverb On
+    type: group
+    min: 1
+    max: 1
+  - name: Reverb Toggle
+    value: 31
+    description: Reverb Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: Tremolo Off
+    value: 32
+    description: Tremolo Off
+    type: group
+    min: 0
+    max: 0
+  - name: Tremolo On
+    value: 32
+    description: Tremolo On
+    type: group
+    min: 1
+    max: 1
+  - name: Tremolo Toggle
+    value: 32
+    description: Tremolo Toggle
+    type: group
+    min: 2
+    max: 2
+  - name: Highpass 40 Hz
+    value: 33
+    description: Highpass Filter 1
+    type: group
+    min: 0
+    max: '0'
+  - name: Highpass 110 Hz
+    value: 33
+    description: Highpass Filter 2
+    type: group
+    min: 1
+    max: 1
+  - name: Highpass 180Hz
+    value: 33
+    description: Highpass Filter 3
+    type: group
+    min: 2
+    max: 2
