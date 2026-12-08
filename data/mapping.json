@@ -1095,20 +1095,6 @@
       ]
     },
     {
-      "name": "The GigRig",
-      "value": "gigrig",
-      "models": [
-        {
-          "name": "Guitar Tech",
-          "value": "guitartech"
-        },
-        {
-          "name": "Wet/Dry Machine",
-          "value": "wetdrymachine"
-        }
-      ]
-    },
-    {
       "name": "HeadRush",
       "value": "headrush",
       "models": [
@@ -2981,6 +2967,20 @@
       ]
     },
     {
+      "name": "The GigRig",
+      "value": "gigrig",
+      "models": [
+        {
+          "name": "Guitar Tech",
+          "value": "guitartech"
+        },
+        {
+          "name": "Wet/Dry Machine",
+          "value": "wetdrymachine"
+        }
+      ]
+    },
+    {
       "name": "Tone King",
       "value": "toneking",
       "models": [
@@ -2991,6 +2991,10 @@
         {
           "name": "Imperial Tri-Tube Preamp",
           "value": "imperialtritubepreamp"
+        },
+        {
+          "name": "Royce",
+          "value": "royce"
         }
       ]
     },
