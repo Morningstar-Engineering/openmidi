@@ -6,7 +6,9 @@ device_type: effect
 email: jensen.ianm@gmail.com
 url: ''
 midi_channel:
-  instructions: ''
+  instructions: >-
+    Set the receive channel with the MIDI In Chan device setting. Omni listens
+    on all channels.
 midi_inputs:
   - name: MIDI IN
     type: unknown
@@ -15,7 +17,10 @@ midi_inputs:
 midi_outputs: []
 midi_thru: 'Yes'
 pc:
-  description: ''
+  description: >-
+    PC 1-126 loads preset 1-126 (01A-42C). Value 0 is ignored. With Ignore
+    Redundant PC on, a PC for the preset that is already active does nothing;
+    with it off, the saved preset is reloaded.
 cc:
   - name: Bank Select
     value: '102'
@@ -83,19 +88,28 @@ cc:
     max: 127
   - name: 'Binding Stomp Mode Foot A '
     value: '17'
-    description: 'All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON ;'
+    description: >-
+      All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON
+      ; with Toggle Logic set to Toggle, any non-zero value toggles the binding
+      ;
     type: variable
     min: 0
     max: 127
   - name: Binding Stomp Mode Foot B
     value: '18'
-    description: 'All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON ;'
+    description: >-
+      All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON
+      ; with Toggle Logic set to Toggle, any non-zero value toggles the binding
+      ;
     type: variable
     min: 0
     max: 127
   - name: Binding Stomp Mode Foot C
     value: '19'
-    description: 'All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON ;'
+    description: >-
+      All binding types : 0 - 63 turns binding OFF ; 64 - 127 turns binding ON
+      ; with Toggle Logic set to Toggle, any non-zero value toggles the binding
+      ;
     type: variable
     min: 0
     max: 127
@@ -145,7 +159,9 @@ cc:
     max: 127
   - name: Looper Enter/Exit
     value: '110'
-    description: Enters/Exits the looper screen
+    description: >-
+      Enters/Exits the looper screen. Any looper CC (110-118) opens the looper
+      screen.
     type: variable
     min: '1'
     max: 127
