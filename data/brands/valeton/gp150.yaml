@@ -1,0 +1,308 @@
+brand: Valeton
+model: GP-150
+brandName: Valeton
+modelName: GP-150
+device_type: guitar_processor
+url: >-
+  https://www.valeton.net/download/315/online-manual/23072/gp-150_online-manual_en_firmware-v1-0-5-pdf.pdf
+midi_channel:
+  instructions: >-
+    Global Settings > MIDI Settings. Set EXP/FS Type to MIDI before using the
+    top-panel MIDI IN jack. MIDI IN Source: TRS Only, USB Only, or Mixed
+    (default Mixed). Input Ch (TRS): Omni, or 1-16 (default Omni). Input Ch
+    (USB): Omni, or 1-16 (default Omni).
+midi_inputs:
+  - name: MIDI IN (1/4 inch TRS, shared with the EXP/FS jack)
+    type: unknown
+  - name: USB
+    type: usb_device
+midi_outputs: []
+midi_thru: unknown
+midi_clock: unknown
+phantom_power: unknown
+midi_mapping: not applicable
+pc:
+  description: >-
+    200 patch slots (001-200). CC 0 (PATCH MSB) selects the bank, then a
+    Program Change recalls the patch. Patches 001-128: CC 0 = 0, PC 0-127.
+    Patches 129-200: CC 0 = 1, PC 0-71.
+cc:
+  - name: PATCH MSB
+    value: '0'
+    description: >-
+      001-128: CC 0 = 0, PC 0-127 ; 129-200: CC 0 = 1, PC 0-71 ;
+    min: 0
+    max: '1'
+    type: group
+  - name: Patch Volume
+    value: '7'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: EXP1 Parameter
+    value: '11'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: EXP2 Parameter
+    value: '12'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: EXP1 State Switching
+    value: '13'
+    description: '0 - 63 : A ; 64 - 127 : B ;'
+    min: 0
+    max: 127
+    type: group
+  - name: Quick Access Para 1
+    value: '16'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: Quick Access Knob 1 parameter adjustment
+    value: '17'
+    description: >-
+      0 - 63 : Turn down by 1 step ; 64 - 127 : Turn up by 1 step ;
+    min: 0
+    max: 127
+    type: group
+  - name: Quick Access Knob 2
+    value: '18'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: Quick Access Knob 2 parameter adjustment
+    value: '19'
+    description: >-
+      0 - 63 : Turn down by 1 step ; 64 - 127 : Turn up by 1 step ;
+    min: 0
+    max: 127
+    type: group
+  - name: Quick Access Knob 3
+    value: '20'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: Quick Access Knob 3 parameter adjustment
+    value: '21'
+    description: >-
+      0 - 63 : Turn down by 1 step ; 64 - 127 : Turn up by 1 step ;
+    min: 0
+    max: 127
+    type: group
+  - name: Patch -
+    value: '24'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Patch +
+    value: '25'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Unit Mode
+    value: '28'
+    description: '0 - 63 : Patch Mode ; 64 - 127 : Stomp Mode ;'
+    min: 0
+    max: 127
+    type: group
+  - name: NR Module on/off
+    value: '48'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: PRE Module on/off
+    value: '49'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: WAH Module on/off
+    value: '50'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: DST Module on/off
+    value: '51'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: N→S/NAM Module on/off
+    value: '52'
+    description: >-
+      0 - 63 : off ; 64 - 127 : on ; Firmware V1.1.1 MIDI list names this
+      N→S/NAM. The V1.0.5 manual names the same CC NS Module.
+    min: 0
+    max: 127
+    type: group
+  - name: AMP Module on/off
+    value: '53'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: CAB Module on/off
+    value: '54'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: EQ Module on/off
+    value: '55'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: MOD Module on/off
+    value: '56'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: DLY Module on/off
+    value: '57'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: RVB Module on/off
+    value: '58'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: VOL Module on/off
+    value: '59'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: Tuner Module
+    value: '60'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Looper
+    value: '61'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Looper Record
+    value: '62'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Looper Auto Record
+    value: '63'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Looper Play/Stop
+    value: '64'
+    description: '0 - 63 : off ; 64 - 127 : on ;'
+    min: 0
+    max: 127
+    type: group
+  - name: Delete Loop
+    value: '65'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Looper Recording Volume
+    value: '66'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: Looper Playback Volume
+    value: '67'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
+  - name: Looper Placement
+    value: '68'
+    description: '0 - 63 : Post ; 64 - 127 : Pre ;'
+    min: 0
+    max: 127
+    type: group
+  - name: CTRL A
+    value: '69'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: CTRL B
+    value: '70'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Tempo MSB
+    value: '73'
+    description: Used with CC 74.
+    min: 0
+    max: '2'
+    type: group
+  - name: Tempo
+    value: '74'
+    description: >-
+      CC 73 = 0, CC 74 = 40-127 : 40-127 BPM ; CC 73 = 1, CC 74 = 0-127 :
+      128-255 BPM ; CC 73 = 2, CC 74 = 0-44 : 256-300 BPM ;
+    min: 0
+    max: 127
+    type: variable
+  - name: Tap Tempo
+    value: '75'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Drum Machine Menu
+    value: '92'
+    description: ''
+    min: 0
+    max: 127
+    type: variable
+  - name: Drum Machine Play/Stop
+    value: '93'
+    description: '0 - 63 : Stop ; 64 - 127 : Play ;'
+    min: 0
+    max: 127
+    type: group
+  - name: Drum Machine Type MSB
+    value: '94'
+    description: Used with CC 95.
+    min: 0
+    max: '1'
+    type: group
+  - name: Drum Machine Type
+    value: '95'
+    description: >-
+      001-128 : CC 94 = 0, CC 95 = 0-127 ; 129 : CC 94 = 1, CC 95 = 0 ;
+    min: 0
+    max: 127
+    type: variable
+  - name: Drum Machine Volume
+    value: '96'
+    description: ''
+    min: 0
+    max: '100'
+    type: variable
