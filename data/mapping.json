@@ -3095,6 +3095,10 @@
       "value": "valeton",
       "models": [
         {
+          "name": "Gp-150",
+          "value": "gp150"
+        },
+        {
           "name": "Gp-200",
           "value": "gp200"
         },
