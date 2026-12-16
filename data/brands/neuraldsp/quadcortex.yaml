@@ -1,5 +1,5 @@
 midi_in: DIN5/USB
-midi_thru: No
+midi_thru: Yes (Software Toggle)
 phantom_power: None
 midi_clock: Yes
 
@@ -178,15 +178,15 @@ cc:
     min: 64
     max: 127
     type: variable
-  - name: Open Looper X Editor (>= CorOS 2.1.0)
+  - name: Close Looper X Editor (>= CorOS 2.1.0)
     value: 48
-    description: Opens the Looper X parameter editor in Perform mode. A Looper X block must be on the grid.
+    description: Closes the Looper X parameter editor ('Perform' Mode).
     min: 0
     max: 63
     type: variable
-  - name: Close Looper X Editor (>= CorOS 2.1.0)
+  - name: Open Looper X Editor (>= CorOS 2.1.0)
     value: 48
-    description: Closes the Looper X parameter editor.
+    description: Opens the Looper X parameter editor. A Looper X block must be on the grid.
     min: 64
     max: 127
     type: variable
@@ -270,8 +270,8 @@ cc:
   - name: MIDI Clock Start
     value: 59
     description: |-
-      • Value 0 = OFF
-      • Value 1 = ON
+      • Value 0 = Free
+      • Value 1 = Sync
     min: 0
     max: 1
     type: variable
@@ -285,7 +285,21 @@ cc:
     type: variable
   - name: Routing Mode parameter
     value: 61
-    description: Value 0-13 = Grid > I/Os > Multi Out
+    description: |-
+      • Value 0 = Grid
+      • Value 1 = Input 1
+      • Value 2 = Input 2
+      • Value 3 = Return 1
+      • Value 4 = Return 2
+      • Value 5 = Inputs 1/2
+      • Value 6 = Returns 1/2
+      • Value 7 = Output 1
+      • Value 8 = Output 2
+      • Value 9 = Output 3
+      • Value 10 = Output 4
+      • Value 11 = Outputs 1/2
+      • Value 12 = Outputs 3/4
+      • Value 13 = 'Multiple Outputs' block
     min: 0
     max: 13
     type: variable
@@ -300,4 +314,472 @@ cc:
     description: Repeated identical PC messages do not reload the preset, and the related CC 0 and CC 32 messages are ignored too. The device keeps this setting until another value is received.
     min: 64
     max: 127
+    type: variable
+  - name: Preset Navigation - Previous Preset
+    value: 63
+    description: Loads the previous Preset in the current Setlist.
+    min: 0
+    max: 0
+    type: variable
+  - name: Preset Navigation - Next Preset
+    value: 63
+    description: Loads the next Preset in the current Setlist.
+    min: 1
+    max: 1
+    type: variable
+  - name: 'Row 1: Input Gate Off'
+    value: 65
+    min: 0
+    max: 4
+    type: variable
+  - name: 'Row 1: Input Gate On'
+    value: 65
+    min: 5
+    max: 9
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 1 Bypass'
+    value: 65
+    min: 10
+    max: 14
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 1 Enable'
+    value: 65
+    min: 15
+    max: 19
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 2 Bypass'
+    value: 65
+    min: 20
+    max: 24
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 2 Enable'
+    value: 65
+    min: 25
+    max: 29
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 3 Bypass'
+    value: 65
+    min: 30
+    max: 34
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 3 Enable'
+    value: 65
+    min: 35
+    max: 39
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 4 Bypass'
+    value: 65
+    min: 40
+    max: 44
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 4 Enable'
+    value: 65
+    min: 45
+    max: 49
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 5 Bypass'
+    value: 65
+    min: 50
+    max: 54
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 5 Enable'
+    value: 65
+    min: 55
+    max: 59
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 6 Bypass'
+    value: 65
+    min: 60
+    max: 64
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 6 Enable'
+    value: 65
+    min: 65
+    max: 69
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 7 Bypass'
+    value: 65
+    min: 70
+    max: 74
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 7 Enable'
+    value: 65
+    min: 75
+    max: 79
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 8 Bypass'
+    value: 65
+    min: 80
+    max: 84
+    type: variable
+  - name: 'Row 1: Virtual Device Slot 8 Enable'
+    value: 65
+    min: 85
+    max: 89
+    type: variable
+  - name: 'Row 1: Output Unmute'
+    value: 65
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 90
+    max: 94
+    type: variable
+  - name: 'Row 1: Output Mute'
+    value: 65
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 95
+    max: 99
+    type: variable
+  - name: 'Row 1: Output Solo Off'
+    value: 65
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 100
+    max: 104
+    type: variable
+  - name: 'Row 1: Output Solo On'
+    value: 65
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 105
+    max: 109
+    type: variable
+  - name: 'Row 2: Input Gate Off'
+    value: 66
+    min: 0
+    max: 4
+    type: variable
+  - name: 'Row 2: Input Gate On'
+    value: 66
+    min: 5
+    max: 9
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 1 Bypass'
+    value: 66
+    min: 10
+    max: 14
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 1 Enable'
+    value: 66
+    min: 15
+    max: 19
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 2 Bypass'
+    value: 66
+    min: 20
+    max: 24
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 2 Enable'
+    value: 66
+    min: 25
+    max: 29
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 3 Bypass'
+    value: 66
+    min: 30
+    max: 34
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 3 Enable'
+    value: 66
+    min: 35
+    max: 39
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 4 Bypass'
+    value: 66
+    min: 40
+    max: 44
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 4 Enable'
+    value: 66
+    min: 45
+    max: 49
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 5 Bypass'
+    value: 66
+    min: 50
+    max: 54
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 5 Enable'
+    value: 66
+    min: 55
+    max: 59
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 6 Bypass'
+    value: 66
+    min: 60
+    max: 64
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 6 Enable'
+    value: 66
+    min: 65
+    max: 69
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 7 Bypass'
+    value: 66
+    min: 70
+    max: 74
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 7 Enable'
+    value: 66
+    min: 75
+    max: 79
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 8 Bypass'
+    value: 66
+    min: 80
+    max: 84
+    type: variable
+  - name: 'Row 2: Virtual Device Slot 8 Enable'
+    value: 66
+    min: 85
+    max: 89
+    type: variable
+  - name: 'Row 2: Output Unmute'
+    value: 66
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 90
+    max: 94
+    type: variable
+  - name: 'Row 2: Output Mute'
+    value: 66
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 95
+    max: 99
+    type: variable
+  - name: 'Row 2: Output Solo Off'
+    value: 66
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 100
+    max: 104
+    type: variable
+  - name: 'Row 2: Output Solo On'
+    value: 66
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 105
+    max: 109
+    type: variable
+  - name: 'Row 3: Input Gate Off'
+    value: 67
+    min: 0
+    max: 4
+    type: variable
+  - name: 'Row 3: Input Gate On'
+    value: 67
+    min: 5
+    max: 9
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 1 Bypass'
+    value: 67
+    min: 10
+    max: 14
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 1 Enable'
+    value: 67
+    min: 15
+    max: 19
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 2 Bypass'
+    value: 67
+    min: 20
+    max: 24
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 2 Enable'
+    value: 67
+    min: 25
+    max: 29
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 3 Bypass'
+    value: 67
+    min: 30
+    max: 34
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 3 Enable'
+    value: 67
+    min: 35
+    max: 39
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 4 Bypass'
+    value: 67
+    min: 40
+    max: 44
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 4 Enable'
+    value: 67
+    min: 45
+    max: 49
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 5 Bypass'
+    value: 67
+    min: 50
+    max: 54
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 5 Enable'
+    value: 67
+    min: 55
+    max: 59
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 6 Bypass'
+    value: 67
+    min: 60
+    max: 64
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 6 Enable'
+    value: 67
+    min: 65
+    max: 69
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 7 Bypass'
+    value: 67
+    min: 70
+    max: 74
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 7 Enable'
+    value: 67
+    min: 75
+    max: 79
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 8 Bypass'
+    value: 67
+    min: 80
+    max: 84
+    type: variable
+  - name: 'Row 3: Virtual Device Slot 8 Enable'
+    value: 67
+    min: 85
+    max: 89
+    type: variable
+  - name: 'Row 3: Output Unmute'
+    value: 67
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 90
+    max: 94
+    type: variable
+  - name: 'Row 3: Output Mute'
+    value: 67
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 95
+    max: 99
+    type: variable
+  - name: 'Row 3: Output Solo Off'
+    value: 67
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 100
+    max: 104
+    type: variable
+  - name: 'Row 3: Output Solo On'
+    value: 67
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 105
+    max: 109
+    type: variable
+  - name: 'Row 4: Input Gate Off'
+    value: 68
+    min: 0
+    max: 4
+    type: variable
+  - name: 'Row 4: Input Gate On'
+    value: 68
+    min: 5
+    max: 9
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 1 Bypass'
+    value: 68
+    min: 10
+    max: 14
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 1 Enable'
+    value: 68
+    min: 15
+    max: 19
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 2 Bypass'
+    value: 68
+    min: 20
+    max: 24
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 2 Enable'
+    value: 68
+    min: 25
+    max: 29
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 3 Bypass'
+    value: 68
+    min: 30
+    max: 34
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 3 Enable'
+    value: 68
+    min: 35
+    max: 39
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 4 Bypass'
+    value: 68
+    min: 40
+    max: 44
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 4 Enable'
+    value: 68
+    min: 45
+    max: 49
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 5 Bypass'
+    value: 68
+    min: 50
+    max: 54
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 5 Enable'
+    value: 68
+    min: 55
+    max: 59
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 6 Bypass'
+    value: 68
+    min: 60
+    max: 64
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 6 Enable'
+    value: 68
+    min: 65
+    max: 69
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 7 Bypass'
+    value: 68
+    min: 70
+    max: 74
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 7 Enable'
+    value: 68
+    min: 75
+    max: 79
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 8 Bypass'
+    value: 68
+    min: 80
+    max: 84
+    type: variable
+  - name: 'Row 4: Virtual Device Slot 8 Enable'
+    value: 68
+    min: 85
+    max: 89
+    type: variable
+  - name: 'Row 4: Output Unmute'
+    value: 68
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 90
+    max: 94
+    type: variable
+  - name: 'Row 4: Output Mute'
+    value: 68
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 95
+    max: 99
+    type: variable
+  - name: 'Row 4: Output Solo Off'
+    value: 68
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 100
+    max: 104
+    type: variable
+  - name: 'Row 4: Output Solo On'
+    value: 68
+    description: 'Not controllable if the Output block is assigned to Row 3, Row 4, Row 3/4, or Not In Use'
+    min: 105
+    max: 109
     type: variable
