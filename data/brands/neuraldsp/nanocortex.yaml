@@ -1,81 +1,121 @@
 brand: Neural DSP
 model: Nano Cortex
 email: kristine@morningstarfx.com
-url: >-
-  https://neuraldsp.com/manual/nano-cortex?srsltid=AfmBOoqTbi34WOmzzhqxTQ27RfkfXa6U1r2wBMDNlMgOvztqoiXroifz#Incoming-MIDI-CC-List
+url: https://neuraldsp.com/manual/nano-cortex#Incoming-MIDI-CC-List
 midi_channel:
-  instructions: ''
-midi_clock: unknown
-midi_in: unknown
-midi_thru: unknown
+  instructions: |-
+    In the Cortex Cloud app, tap the contextual menu button in the upper-right corner and select Settings.
+    Under EXP/MIDI INPUT BEHAVIOR, set MIDI CHANNEL to the Nano Cortex base MIDI channel.
+    To receive MIDI over TRS, set INPUT MODE to MIDI (the shared EXP/MIDI jack defaults to Expression Pedal).
+midi_clock: Yes (Receive only; MIDI CLOCK SOURCE = Off, USB or TRS MIDI)
+midi_in: USB-C or TRS MIDI Type-A (shared EXP/MIDI jack)
+midi_thru: Yes (Software Toggle; forwards TRS MIDI input to USB MIDI output)
 pc:
-  description: ''
-phantom_power: unknown
+  description: |-
+    Program Change 0-63 recalls the 64 Preset slots under ALL PRESETS (Program 0 = first slot).
+    No incoming bank select is used.
+phantom_power: None
 midi_mapping: not applicable
 cc:
-  - name: Expression Pedal position.
-    value: '1'
-    description: '0 : Heel Position ; 127 : Toe Position ;'
+  - name: 'Expression Pedal Position'
+    value: 1
+    description: 'Value 0: Heel, Value 127: Toe'
     min: 0
     max: 127
     type: variable
-  - name: INPUT GATE Slot bypass
-    value: '34'
-    description: '0 - 63 : Off ;  64 - 127 : On ;'
+  - name: 'Input Gate: Off'
+    value: 34
+    min: 0
+    max: 63
+    type: variable
+  - name: 'Input Gate: On'
+    value: 34
+    min: 64
+    max: 127
+    type: variable
+  - name: 'Capture: Off'
+    value: 35
+    min: 0
+    max: 63
+    type: variable
+  - name: 'Capture: On'
+    value: 35
+    min: 64
+    max: 127
+    type: variable
+  - name: 'Cab/IR: Off'
+    value: 36
+    min: 0
+    max: 63
+    type: variable
+  - name: 'Cab/IR: On'
+    value: 36
+    min: 64
+    max: 127
+    type: variable
+  - name: 'FX Slot 1: Off'
+    value: 37
+    min: 0
+    max: 63
+    type: variable
+  - name: 'FX Slot 1: On'
+    value: 37
+    min: 64
+    max: 127
+    type: variable
+  - name: 'FX Slot 2: Off'
+    value: 38
+    min: 0
+    max: 63
+    type: variable
+  - name: 'FX Slot 2: On'
+    value: 38
+    min: 64
+    max: 127
+    type: variable
+  - name: 'FX Slot 3: Off'
+    value: 39
+    min: 0
+    max: 63
+    type: variable
+  - name: 'FX Slot 3: On'
+    value: 39
+    min: 64
+    max: 127
+    type: variable
+  - name: 'FX Slot 4: Off'
+    value: 40
+    min: 0
+    max: 63
+    type: variable
+  - name: 'FX Slot 4: On'
+    value: 40
+    min: 64
+    max: 127
+    type: variable
+  - name: 'FX Slot 5: Off'
+    value: 41
+    min: 0
+    max: 63
+    type: variable
+  - name: 'FX Slot 5: On'
+    value: 41
+    min: 64
+    max: 127
+    type: variable
+  - name: 'Tap Tempo'
+    value: 42
+    description: 'Tap Tempo press emulation'
     min: 0
     max: 127
     type: variable
-  - name: CAPTURE Slot bypass
-    value: '35'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
+  - name: 'Tuner: Off'
+    value: 43
     min: 0
-    max: 127
+    max: 63
     type: variable
-  - name: CAB/IR Slot bypass
-    value: '36'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: FX Slot 1 bypass
-    value: '37'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: FX Slot 2 bypass
-    value: '38'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: FX Slot 3 bypass
-    value: '39'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: FX Slot 4 bypass
-    value: '40'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: FX Slot 5 bypass
-    value: '41'
-    description: '0 - 63 : Off ; 64 - 127 : On ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: Tap Tempo control
-    value: '42'
-    description: '0 - 127 : Tap ;'
-    min: 0
-    max: 127
-    type: variable
-  - name: Tuner access
-    value: '43'
-    description: '0 - 63 : Tuner Off ; 64 - 127 : Tuner On ;'
-    min: 0
+  - name: 'Tuner: On'
+    value: 43
+    min: 64
     max: 127
     type: variable
