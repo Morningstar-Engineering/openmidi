@@ -741,6 +741,10 @@
       "value": "emcustom",
       "models": [
         {
+          "name": "AMI Bogner Ecstasy",
+          "value": "amibognerecstasy"
+        },
+        {
           "name": "AMI Universal Dual TRS",
           "value": "amiuniversaldualtrs"
         }
