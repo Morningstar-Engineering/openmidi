@@ -1,0 +1,246 @@
+brand: Mentha Works
+model: Monk Echo
+device_type: effect
+email: roberto.lazo.aquije@gmail.com
+url: 'https://mentha.works/manual/'
+midi_channel:
+  instructions: >-
+    Press and hold the macro control encoder to enter System Settings, then go
+    to MIDI IN > CH RX and choose OMNI, 1-16 or OFF. CC RX, PC RX and CLK RX
+    must be ON to receive CC, PC and MIDI Clock. The transmit channel is set in
+    MIDI OUT > CH TX. The MIDI output can be set to THRU, OUT or MERGE in MIDI
+    OUT > TYPE.
+midi_clock: Unknown
+midi_inputs: []
+midi_outputs: []
+midi_thru: 'Yes'
+pc:
+  description: >-
+    PC 1-100: recall presets 1-100 and activate (exit bypass). PC 101: initiate
+    preset save; the following PC 1-100 saves/overwrites the current sound in
+    that slot. PC 111-118: toggle LED buttons 1-8. PC 121: bypass on. PC 122:
+    activate (bypass off). PC 123: toggle bypass. To recall a preset while
+    staying in bypass, send PC 1-100 followed by PC 121. PC numbers use the
+    0-127 range; if your controller displays 1-128, add 1.
+phantom_power: Unknown
+midi_mapping: >-
+  CC numbers are listed as fixed assignments in the manual. Knobs, macro
+  control, filters and delay width have an MSB CC and an LSB CC (LSB = MSB +
+  32). To control several parameters with one CC, set up the macro control on
+  the pedal and send CC 1 (MSB) / CC 33 (LSB).
+cc:
+  - name: Macro Control (MSB)
+    value: 1
+    description: Morphs all parameters assigned to the macro control
+    type: variable
+    min: 0
+    max: 127
+  - name: Macro Control (LSB)
+    value: 33
+    description: Fine resolution (LSB) for CC 1
+    type: variable
+    min: 0
+    max: 127
+  - name: Low-Cut Filter (High-Pass) (MSB)
+    value: 2
+    description: High-pass filter 12 dB/octave
+    type: variable
+    min: 0
+    max: 127
+  - name: Low-Cut Filter (High-Pass) (LSB)
+    value: 34
+    description: Fine resolution (LSB) for CC 2
+    type: variable
+    min: 0
+    max: 127
+  - name: High-Cut Filter (Low-Pass) (MSB)
+    value: 3
+    description: Low-pass filter 12 dB/octave
+    type: variable
+    min: 0
+    max: 127
+  - name: High-Cut Filter (Low-Pass) (LSB)
+    value: 35
+    description: Fine resolution (LSB) for CC 3
+    type: variable
+    min: 0
+    max: 127
+  - name: Delay Width (MSB)
+    value: 4
+    description: Delay panning width
+    type: variable
+    min: 0
+    max: 127
+  - name: Delay Width (LSB)
+    value: 36
+    description: Fine resolution (LSB) for CC 4
+    type: variable
+    min: 0
+    max: 127
+  - name: Subdivisions
+    value: 5
+    description: >-
+      Tap tempo and MIDI clock subdivision: 0 = X (no sync); 1 = 1/1; 2 = 1/2
+      dotted; 3 = 1/2; 4 = 1/2 triplet; 5 = 1/4 dotted; 6 = 1/4; 7 = 1/4
+      triplet; 8 = 1/8 dotted; 9 = 1/8; 10 = 1/8 triplet; 11 = 1/16 dotted; 12 =
+      1/16; 13 = 1/16 triplet; 14 = 1/32 dotted; 15 = 1/32; 16 = 1/32 triplet;
+      17 = 1/64 dotted; 18 = 1/64
+    type: variable
+    min: 0
+    max: 18
+  - name: Macro Ramp Speed
+    value: 6
+    description: Speed of the macro ramp
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 1 - Wet/Dry (MSB)
+    value: 11
+    description: Wet/Dry with button 1 off; Input Level with button 1 on
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 1 - Wet/Dry (LSB)
+    value: 43
+    description: Fine resolution (LSB) for CC 11
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 2 - Reverb/Delay (MSB)
+    value: 12
+    description: Reverb/Delay
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 2 - Reverb/Delay (LSB)
+    value: 44
+    description: Fine resolution (LSB) for CC 12
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 3 - Delay Time (MSB)
+    value: 13
+    description: Delay Time
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 3 - Delay Time (LSB)
+    value: 45
+    description: Fine resolution (LSB) for CC 13
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 4 - Feedback (MSB)
+    value: 14
+    description: Feedback
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 4 - Feedback (LSB)
+    value: 46
+    description: Fine resolution (LSB) for CC 14
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 5 - Monk Voice (MSB)
+    value: 15
+    description: Monk Voice with button 5 off; Voice Character with button 5 on
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 5 - Monk Voice (LSB)
+    value: 47
+    description: Fine resolution (LSB) for CC 15
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 6 - Select Vowel (MSB)
+    value: 16
+    description: Select Vowel with button 6 off; Auto Vowel Glide with button 6 on
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 6 - Select Vowel (LSB)
+    value: 48
+    description: Fine resolution (LSB) for CC 16
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 7 - Modulation (MSB)
+    value: 17
+    description: Modulation with button 7 off; Fluctuation with button 7 on
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 7 - Modulation (LSB)
+    value: 49
+    description: Fine resolution (LSB) for CC 17
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 8 - Distortion (MSB)
+    value: 18
+    description: Distortion with button 8 off; Degradation with button 8 on
+    type: variable
+    min: 0
+    max: 127
+  - name: Knob 8 - Distortion (LSB)
+    value: 50
+    description: Fine resolution (LSB) for CC 18
+    type: variable
+    min: 0
+    max: 127
+  - name: Button 1 - Input Level
+    value: 21
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 2 - Reverb Pre-Delay
+    value: 22
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 3 - Reverse Delay
+    value: 23
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 4 - Reverb Grains
+    value: 24
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 5 - Voice Character
+    value: 25
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 6 - Auto Vowel Glide
+    value: 26
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 7 - Fluctuation
+    value: 27
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Button 8 - Degradation
+    value: 28
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
+  - name: Bypass
+    value: 30
+    description: 0-64 = Off; 65-127 = On
+    type: fixed
+    min: 0
+    max: 127
