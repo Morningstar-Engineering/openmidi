@@ -1611,6 +1611,16 @@
       ]
     },
     {
+      "name": "Mentha Works",
+      "value": "menthaworks",
+      "models": [
+        {
+          "name": "Monk Echo",
+          "value": "monkecho"
+        }
+      ]
+    },
+    {
       "name": "Meris",
       "value": "meris",
       "models": [
