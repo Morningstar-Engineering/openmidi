@@ -1,0 +1,94 @@
+brand: EM Custom
+model: AMI Bogner Ecstasy
+device_type: midi_interface
+email: cultoporc@hotmail.fr
+url: 'https://emcustom.eu/amp-midi-switcher-interface.html'
+midi_channel:
+  instructions: >-
+    The default MIDI channel is 1, but it can be changed.
+
+    - Press and hold the switch until the LED starts blinking.
+
+    - The interface is in channel learn mode.
+
+    - Send any MIDI message (PC or CC) on the new MIDI channel.
+
+    - The interface will remember the MIDI channel.
+
+    Note: on MIDI channel 16 (OMNI) the interface responds to messages on all
+    MIDI channels.
+midi_clock: Unknown
+midi_inputs: []
+midi_outputs: []
+midi_thru: 'No'
+pc:
+  description: Unknown
+phantom_power: Unknown
+midi_mapping: Not Applicable
+cc:
+  - name: Green Channel
+    value: '76'
+    description: Select Channel 1 (Green)
+    type: fixed
+    min: '64'
+    max: 127
+  - name: Blue Channel
+    value: '77'
+    description: Select Channel 2 (Blue)
+    type: fixed
+    min: 64
+    max: 127
+  - name: Red Channel
+    value: '78'
+    description: Select Channel 3 (Red)
+    type: fixed
+    min: 64
+    max: 127
+  - name: Boost 1 ON
+    value: '79'
+    description: Activate Boost 1
+    type: group
+    min: 64
+    max: 127
+  - name: Boost 1 OFF
+    value: 79
+    description: Desactivate Boost 1
+    type: group
+    min: '0'
+    max: '62'
+  - name: Boost 2 ON
+    value: '80'
+    description: Activate Boost 2
+    type: group
+    min: 64
+    max: 127
+  - name: Boost 2 OFF
+    value: '80'
+    description: Desactivate Boost 2
+    type: group
+    min: 0
+    max: 62
+  - name: Loop ON
+    value: '81'
+    description: Activate Effect Loop
+    type: group
+    min: 64
+    max: 127
+  - name: Loop OFF
+    value: '81'
+    description: Desactivate Effect Loop
+    type: group
+    min: 0
+    max: 62
+  - name: Standby ON
+    value: '82'
+    description: Activate Standby
+    type: group
+    min: 64
+    max: 127
+  - name: Standby OFF
+    value: '82'
+    description: Desactivate Standby
+    type: group
+    min: 0
+    max: 62
